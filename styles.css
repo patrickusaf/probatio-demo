@@ -151,6 +151,7 @@ tbody tr:hover td,.lista tr:hover td{background:#F8FAFA}
 a.ev:hover{filter:brightness(.94);text-decoration:none}
 .ev-ratificacion{background:var(--lacre);color:#fff}
 .ev-limite{background:var(--fiordo);color:#fff}
+.ev-hito{background:#FBF3E2;color:#7A5410;border-color:#E8D3A2}
 .ev-tarea{background:var(--hielo);color:var(--fiordo);border-color:var(--niebla)}
 .ev-cobro{background:var(--niebla);color:var(--fiordo)}
 .ev-conservacion{background:#fff;color:var(--acero);border:1px dashed var(--acero)}
@@ -471,3 +472,11 @@ section[id]{scroll-margin-top:84px}
   .proceso-paso{max-width:none}
   .proceso-flecha{transform:rotate(90deg);align-self:center;margin:2px 0}
 }
+
+/* Encargo e informe pericial */
+.persona{border-top:1px solid var(--linea);padding:12px 0}
+.enlinea{display:inline}
+button.enlace{background:none;border:0;padding:0;color:var(--lacre);text-decoration:underline;font:inherit;font-size:.85rem;cursor:pointer}
+.huella{word-break:break-all;font-family:ui-monospace,Menlo,monospace;font-size:.72rem}
+.tabla-ancha{overflow-x:auto;margin-bottom:10px}
+.tarjeta.form textarea[readonly]{background:var(--hielo)}

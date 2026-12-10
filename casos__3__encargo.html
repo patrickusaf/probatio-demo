@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encargo · Investigación interna por denuncia de acoso (ejemplo) · Probatio · Demo</title>
+<link rel="icon" type="image/svg+xml" href="img/isotipo-fondo-fiordo.svg">
+<link rel="stylesheet" href="styles.css">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="demo-aviso" role="note"><b>Demostración de Probatio</b> · datos ficticios · no se guarda nada · <a href="https://psforense.es/software/">Conocer Probatio</a></div>
+
+<header class="barra">
+  <a class="marca" href="index.html" title="Panel"><img src="img/isotipo-blanco.svg" alt=""><span>Probatio</span></a>
+  <button class="menu-btn" type="button" data-menu aria-expanded="false" aria-controls="menu-principal"><span class="menu-icono" aria-hidden="true"></span><span>Menú</span><span class="contador" aria-label="Avisos pendientes">4</span></button>
+  <nav id="menu-principal" aria-label="Principal">
+    <a href="index.html" class="">Panel</a>
+    
+    <details class="grupo on"><summary>Trabajo</summary>
+      <div class="submenu">
+        <a href="casos.html" class="on">Casos</a>
+        <a href="clientes.html" class="">Clientes</a>
+        <a href="documentos.html" class="">Documentos</a>
+      </div></details>
+    
+    
+    <details class="grupo "><summary>Facturación</summary>
+      <div class="submenu">
+        <a href="presupuestos.html" class="">Presupuestos</a>
+        <a href="facturas.html" class="">Facturas</a>
+        <a href="gastos.html" class="">Gastos</a>
+        <a href="resumen.html" class="">Resumen anual</a>
+        <a href="gestoria.html" class="">Gestoría</a>
+      </div></details>
+    
+    
+    <details class="grupo "><summary>Recursos</summary>
+      <div class="submenu">
+        <a href="recursos.html" class="">Enlaces y manuales</a>
+        <a href="evaluacion.html" class="">Evaluación psicológica</a>
+        <a href="evaluacion__licencias.html" class="">Licencias de pruebas</a>
+      </div></details>
+    
+    
+    <details class="grupo "><summary>Comercial</summary>
+      <div class="submenu">
+        <a href="leads.html" class="">Leads</a>
+        <a href="despachos.html" class="">Despachos y prescriptores</a>
+        <a href="colaboradores.html" class="">Colaboradores</a>
+      </div></details>
+    
+    <details class="grupo "><summary>Ajustes</summary>
+      <div class="submenu">
+        <a href="config.html" class="">Ajustes generales</a>
+        <a href="usuarios.html" class="">Usuarios y roles</a>
+        <a href="seguridad.html" class="">Seguridad de la cuenta</a>
+        <a href="verifactu.html" class="">Registro de facturación</a>
+      </div></details>
+    <span class="nav-util">
+      <a href="#" data-demo-off class="">Chat <span class="contador" aria-label="1 mensajes sin leer">1</span></a>
+      <a href="notificaciones.html" class="">Avisos <span class="contador" aria-label="3 sin leer">3</span></a>
+      <a href="seguridad.html" class="yo" title="Tu cuenta">Marta <span class="mini">Administrador</span></a>
+    </span>
+  </nav>
+  
+</header>
+<main>
+
+
+
+
+<div class="cabecera">
+  <div><h1>Encargo</h1><p class="mini"><a href="casos__3.html">Investigación interna por denuncia de acoso (ejemplo)</a> · EJ-2026-003</p></div>
+  <a class="btn linea" href="casos__3.html">Volver al caso</a>
+</div>
+<form class="tarjeta form" method="post" action="#" data-demo-form>
+  <h2>Ficha del encargo</h2>
+  <div class="rejilla">
+    <label>Orden<select name="orden_juris" ><option value="">—</option><option value="civil" >Civil</option><option value="social" >Social</option><option value="penal" >Penal</option><option value="contencioso" >Contencioso-administrativo</option><option value="extrajudicial" >Extrajudicial</option></select></label>
+    <label>Tipo de juicio<select name="tipo_juicio" ><option value="">—</option><option value="ordinario" >Ordinario</option><option value="verbal" >Verbal</option><option value="otro" >Otro</option></select></label>
+    <label>Autos<input name="num_autos" value="" placeholder="123/2026" ></label>
+    <label>Designación<select name="designacion" ><option value="">—</option><option value="parte" >Designado por una parte</option><option value="judicial" >Designado por el tribunal</option><option value="comun_acuerdo" >Designado de común acuerdo</option><option value="privado" >Encargo privado</option></select></label>
+    <label>Quién encarga<input name="parte_encargante" value="" ></label>
+  </div>
+  <label>Objeto de la pericia<textarea name="objeto" rows="3" ></textarea></label>
+  <label>Preguntas a responder (una por línea)<textarea name="preguntas" rows="4" ></textarea></label>
+  <div class="rejilla">
+    <label>Conflicto de intereses revisado el<input type="date" name="conflicto_revisado_en" value="" ></label>
+    <label>Sin relación terapéutica previa<select name="sin_doble_rol" ><option value="no">No comprobado</option><option value="si" >Comprobado</option></select></label>
+  </div>
+  <label>Notas de la comprobación<textarea name="conflicto_notas" rows="2" ></textarea></label>
+  <button class="btn">Guardar encargo</button>
+</form>
+
+<section class="tarjeta">
+  <h2>Personas evaluadas y consentimiento</h2>
+  
+  <p class="mini">Todavía no hay personas evaluadas.</p>
+  <form class="linea-form" method="post" action="#" data-demo-form>
+    <input name="nombre" placeholder="Nombre de la persona" required>
+    <select name="relacion" aria-label="Relación"><option value="demandante">Demandante</option><option value="demandado">Demandado</option><option value="progenitor">Progenitor</option><option value="menor">Menor</option><option value="victima">Víctima</option><option value="investigado">Investigado</option><option value="aspirante">Aspirante</option><option value="otro">Otro</option></select>
+    <input type="date" name="fecha_nacimiento" aria-label="Fecha de nacimiento" title="Fecha de nacimiento">
+    <button class="btn peq">Añadir persona</button>
+  </form>
+  <p class="mini">El documento firmado se sube en el caso con la categoría «Consentimiento».</p>
+</section>
+
+<section class="tarjeta">
+  <h2>Hitos procesales</h2>
+  <table class="lista">
+    
+    <tr><td class="mini">Sin hitos.</td></tr>
+  </table>
+  
+  <form class="linea-form" method="get" action="#" data-demo-form>
+    <select name="partida" aria-label="Fecha conocida"><option value="audiencia_previa" >Audiencia previa (juicio ordinario)</option><option value="juicio_vista" >Juicio o vista</option><option value="demanda_verbal" >Presentación de demanda o contestación (juicio verbal)</option><option value="nombramiento" >Nombramiento como perito judicial</option></select>
+    <input type="date" name="fecha" value="" required>
+    <button class="btn linea peq">Calcular plazos</button>
+  </form>
+  
+  <form class="linea-form" method="post" action="#" data-demo-form>
+    <input name="titulo" placeholder="Otro hito" required class="ancho"><input type="date" name="fecha" required><button class="btn peq">Añadir</button>
+  </form>
+</section>
+</main>
+<footer>Probatio · datos confidenciales</footer>
+<script src="app.js" defer></script>
+<div id="demo-toast" role="status" aria-live="polite" hidden></div>
+<script src="demo.js" defer></script>
+</body>
+</html>
+
